@@ -1,4 +1,4 @@
 Welcome to the SoundGPS wiki!
 
-# はじめかた
+# はじめ方
 [はじめに](Getting Started)
