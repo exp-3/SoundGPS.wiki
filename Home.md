@@ -6,7 +6,7 @@ Welcome to the SoundGPS wiki!
 # 開発に際して
 [開発既約](Development Conventions)
 
-[コードの概要](Development/Code Summary)
+[コードの概要](Code Summary)
 
 # 参考
 [参考](Reference)
