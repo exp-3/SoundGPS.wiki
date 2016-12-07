@@ -4,7 +4,7 @@ Welcome to the SoundGPS wiki!
 [はじめに](Getting Started)
 
 # 開発に際して
-[開発既約](Development/Development Conventions)
+[開発既約](Development Conventions)
 [コードの概要](Development/Code Summary)
 
 # 参考
