@@ -13,9 +13,6 @@ export PATH=/落としてきたtoolchainのディレクトリまでのパス/bin
 次に、/toolchainのディレクトリ/arm-none-eabi/libのシンボリックリンクをSoundGPS/lib/arm/lib/newlibに張る。
 また、/toolchainのディレクトリ/arm-none-eabi/includeのシンボリックリンクをSoundGPS/lib/arm/include/newlibに張る。
 ```sh
-$ mkdir SoundGPS/lib/arm
-$ mkdir SoundGPS/lib/arm/lib
-$ mkdir SoundGPS/lib/arm/include
 $ ln -s /toolchainのディレクトリ/gcc/arm-none-eabi/5.4.1 SoundGPS/lib/arm/lib/gcc
 $ ln -s /toolchainのディレクトリ/arm-none-eabi/lib SoundGPS/lib/arm/lib/newlib
 $ ln -s /toolchainのディレクトリ/arm-none-eabi/include SoundGPS/lib/arm/include/newlib
