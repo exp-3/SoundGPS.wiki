@@ -1,5 +1,6 @@
 # 参考
 以下のページを参考に~~(もといコピペ)~~しました。大変参考になりました。ありがとうございました。
+## Raspberry Piのベアメタルプログラミングの基本的事項について
 * [Baking Pi – Operating Systems Development](http://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/os/index.html)
 * [Bare metal programming the Raspberry-Pi](http://www.valvers.com/open-software/raspberry-pi/step01-bare-metal-programming-in-cpt1/)
 * [piでベアメタルプログラミング](http://blog.bobuhiro11.net/2014/01-13-baremetal.html)
