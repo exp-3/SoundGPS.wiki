@@ -67,6 +67,7 @@ screenコマンドによりシリアル通信ができる。
 以下のサイトが参考になるかも
 * [Mac の screen コマンドでシリアル通信](http://qiita.com/hideyuki/items/9258f33180d98ad0cb1e)
 * [screenコマンド一覧](http://www.limy.org/program/screen.html)
+(他にもminicom, TeraTerm, SmartCOMなど、シリアル通信のためのソフトウェアは色々あるので、試してみると良いかも。僕はscreenを使うとterminalがバグるのでminicomを使ってます。また、とある友人はSmartCOMをめっちゃ推してました。)
 
 以下のコマンドを実行
 ```sh
