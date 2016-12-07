@@ -1,6 +1,6 @@
 # コードの概要
-## lib/
-主な機能はgpio, serial, timerの４つ。残りはおまじない。
+## lib
+主な機能はgpio, serial, timerの3つ。残りはおまじない。
 ### gpio
 general purpose I/O。ピンの入力/出力を設定し、また、出力電圧を設定したり、入力電圧を読んだりする。
 ```c
