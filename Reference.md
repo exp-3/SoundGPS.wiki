@@ -1,5 +1,12 @@
 # 参考
 以下のページを参考に~~(もといコピペ)~~しました。大変参考になりました。ありがとうございました。
+## ARM・Raspberry Piのリファレンスマニュアル
+* [BCM2835 ARM Peripherals](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2835/BCM2835-ARM-Peripherals.pdf)
+* [BCM2836 ARM-local peripherals](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2836/QA7_rev3.4.pdf)
+* [Cortex-A7 MPcore Processor Reference Manual](https://www.macs.hw.ac.uk/~hwloidl/Courses/F28HS/DDI0464F_cortex_a7_mpcore_r0p5_trm.pdf)
+* [ARM Architecture Reference Manual ARMv7-A and ARMv7-R edition](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.ddi0406c/index.html)
+* [ARM コンパイラツールチェーン ARM プロセッサをターゲットとしたソフトウェア開発](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0471bj/Cihehhfc.html)
+
 ## Raspberry Piのベアメタルプログラミングの基本的事項について
 * [Baking Pi – Operating Systems Development](http://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/os/index.html)
 * [Bare metal programming the Raspberry-Pi](http://www.valvers.com/open-software/raspberry-pi/step01-bare-metal-programming-in-cpt1/)
