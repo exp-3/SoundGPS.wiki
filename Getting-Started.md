@@ -26,6 +26,7 @@ $ make // SoundGPSディレクトリ内で
 ```
 もしmakeが通らなかったら言ってください。
 
+----
 ## Hello, World!
 ### main関数
 main関数として以下のプログラムを用意する。
@@ -54,5 +55,31 @@ $ make
 1. SDカードをPCで開き、bootパーティション内のkernel.imgを削除する。
 1. makeして出来上がったkernel.imgをbootパーティションに書き込む。
 1. SDカードをPCから抜いて、Raspberry Piに差し込む。
+![kernel.imgを変更する例](images/getting_started/SD_card.png)
+
+尚、ここで横着して、kernel.imgを削除せずに上書きして済まそうとすると、何故かSDカードが認識されなくなるので注意。
 
 ### 通信してみる
+以下のようにケーブルをピンに接続する。
+![ピンとケーブルの色対応](images/getting_started/pin_assign.JPG)
+
+screenコマンドによりシリアル通信ができる。
+以下のサイトが参考になるかも
+* [Mac の screen コマンドでシリアル通信](http://qiita.com/hideyuki/items/9258f33180d98ad0cb1e)
+* [screenコマンド一覧](http://www.limy.org/program/screen.html)
+
+以下のコマンドを実行
+```sh
+$ sudo screen デバイス名 115200
+```
+デバイス名は環境によって異なるが、例えば僕のUbuntu環境下では以下のようになる。
+```sh
+$ sudo screen /dev/ttyUSB0 115200
+```
+これで、
+```sh
+Hello, World!
+Hello, World!
+...
+```
+と出力されれば成功。
