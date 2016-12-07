@@ -1,7 +1,7 @@
 # はじめに
 ## 環境構築
 ### ARM用のToolchainをいれる
-[GNU ARM Embedded Toolchain](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads)を適当なダウンロード。これは、コンパイラやリンカなど、arm用のソフトウェア開発で必要となるツールをセットにしたものなので、これを展開。
+[GNU ARM Embedded Toolchain](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads)を適当な場所にダウンロード。これは、コンパイラやリンカなど、arm用のソフトウェア開発で必要となるツールをセットにしたものなので、これを展開。
 
 ### コンパイラへのパスを通す
 展開したら、そのディレクトリの中のbinディレクトリにパスを通す。Macではどうするべきなのか分からないが、linuxでは.zshrcなどに以下のように記述する。
