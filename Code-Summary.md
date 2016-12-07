@@ -13,7 +13,7 @@ void example(void) {
   // 3.3vが入力されていれば1が、0vが入力されていれば0が返される
   int value = gpio_read(13);
 
-  // ピン47を出力に設定する
+  // ピン47(緑色のLEDに繋がっている)を出力に設定する
   gpio_set_pin_mode(47, GPIO_OUTPUT);
 
   // ピン47に3.3vを入力する
