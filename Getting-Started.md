@@ -1,14 +1,16 @@
-# ARM用のToolchainをいれる
+# はじめに
+## 環境構築
+### ARM用のToolchainをいれる
 [GNU ARM Embedded Toolchain](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads)を適当なダウンロード。これは、コンパイラやリンカなど、arm用のソフトウェア開発で必要となるツールをセットにしたものなので、これを展開。
 
-# コンパイラへのパスを通す
+### コンパイラへのパスを通す
 展開したら、そのディレクトリの中のbinディレクトリにパスを通す。Macではどうするべきなのか分からないが、linuxでは.zshrcなどに以下のように記述する。
 ```sh
-# in .zshrc
+### in .zshrc
 export PATH=/落としてきたtoolchainのディレクトリまでのパス/bin:$PATH
 ```
 
-# ライブラリのシンボリックリンクを張る
+### ライブラリのシンボリックリンクを張る
 /toolchainのディレクトリ/gcc/arm-none-eabi/5.4.1のシンボリックリンクをSoundGPS/lib/arm/lib/gccに張る。
 次に、/toolchainのディレクトリ/arm-none-eabi/libのシンボリックリンクをSoundGPS/lib/arm/lib/newlibに張る。
 また、/toolchainのディレクトリ/arm-none-eabi/includeのシンボリックリンクをSoundGPS/lib/arm/include/newlibに張る。
@@ -18,8 +20,39 @@ $ ln -s /toolchainのディレクトリ/arm-none-eabi/lib SoundGPS/lib/arm/lib/n
 $ ln -s /toolchainのディレクトリ/arm-none-eabi/include SoundGPS/lib/arm/include/newlib
 ```
 
-# makeが通るか確認
+### makeが通るか確認
 ```sh
 $ make // SoundGPSディレクトリ内で
 ```
 もしmakeが通らなかったら言ってください。
+
+## Hello, World!
+### main関数
+main関数として以下のプログラムを用意する。
+```c
+#include "rpi.h"
+
+#include <stdio.h>
+
+int main(void) {
+  rpi_init();
+
+  while(1) {
+    printf("Hello, World!\n");
+  }
+
+  return 0;
+}
+```
+
+### make
+```sh
+$ make
+```
+
+### プログラムの書き込み
+1. SDカードをPCで開き、bootパーティション内のkernel.imgを削除する。
+1. makeして出来上がったkernel.imgをbootパーティションに書き込む。
+1. SDカードをPCから抜いて、Raspberry Piに差し込む。
+
+### 通信してみる
