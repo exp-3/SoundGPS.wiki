@@ -19,7 +19,7 @@
 * BCM2836のPWMのserializeモードを用いて矩形波を出力できるようにした
 * 矩形波のチップレートは最小で4.7 kHz
   * 多少実装が面倒だが、それ以下の周波数も一応出来はする
-* 使い方はCode Summaryを見て
+* 使い方は[Code Summary](Code-Summary#pwm)を見て
   * 簡単に説明すると、`pwm_set_data(data)`で、dataの各bitに従って、上位bitから順に一定間隔でピンのHigh/Lowを切り替えることができる
 
 #### 実演
