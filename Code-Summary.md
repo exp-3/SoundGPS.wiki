@@ -3,7 +3,6 @@
 主な機能をここで説明する。残りはおまじない。
 
 説明でピン番号が時々出てくるけど、その時は[ラズパイ2Bのピンアサイン](https://www.raspberrypi.org/documentation/usage/gpio-plus-and-raspi2/)を参照してください
-![rpi2b_pin_assign](https://www.raspberrypi.org/documentation/usage/gpio-plus-and-raspi2/images/gpio-numbers-pi2.png)
 
 ### gpio
 general purpose I/O。ピンの入力/出力を設定し、また、出力電圧を設定したり、入力電圧を読んだりする。
