@@ -1,6 +1,6 @@
 # コードの概要
 ## lib
-主な機能はgpio, serial, timerの3つ。残りはおまじない。
+主な機能をここで説明する。残りはおまじない。
 ### gpio
 general purpose I/O。ピンの入力/出力を設定し、また、出力電圧を設定したり、入力電圧を読んだりする。
 ```c
@@ -68,5 +68,25 @@ void example(void) {
   // タイマー割り込みハンドラとしてhogeを設定し、割り込み有効化
   // 以後、10000us毎にhoge関数が呼び出される
   timer_attach_interrupt(hoge);
+}
+```
+
+### pwm
+本来のpwmとは用法が異なるが、BCM2836にはpwmの機能にserializeというものがある。
+
+これは、データをセットすると、そのデータのbit列に従って、上位bitから順に、一定間隔で出力を切り替えてくれる、というもの。
+
+尚、本来は、入力した値の幅を持つパルス波を出力する機能
+
+波形はピン12から出てくる
+```c
+void example() {
+  // set chip-rate 10kHz
+  // this must be larger than 4.7kHz
+  pwm_set_frequency(10000);
+  // set waveform 0000_0000_0000_0001_0111_1111_1111_1111
+  pwm_set_data(0x00017fff);
+  // start output
+  pwm_start();
 }
 ```
