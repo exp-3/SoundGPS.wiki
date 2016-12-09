@@ -65,7 +65,7 @@ int main(int ARGC, char *ARGV[]) {
   * [生の波形データ](data/2016/1209/log.txt)
     * 第一列はサンプリングしたデータのインデックス番号
     * 第二列はその振幅(符号付き8bit出力)
-  * [画像](https://github.com/exp-3/SoundGPS/wiki/data/2016/1209/log.png)
+  * [画像](data/2016/1209/log.png)
     ![録音した波形](data/20161209/log.png)
 
 #### 考察
