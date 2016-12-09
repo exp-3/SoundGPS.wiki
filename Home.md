@@ -8,5 +8,7 @@ Welcome to the SoundGPS wiki!
 
 [コードの概要](Code Summary)
 
+[作業記録](Development/Work Report)
+
 # 参考
 [参考](Reference)
