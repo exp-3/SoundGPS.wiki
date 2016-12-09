@@ -13,6 +13,29 @@
   * [生の波形データ](data/20161209/waveform.csv)
   * [画像](data/20161209/waveform.png)
     ![出力波形](data/20161209/waveform.png)
+  * ソースコード
+```c
+#include "rpi.h"
+
+#include <stdio.h>
+
+int main(void) {
+  rpi_init();
+
+  // set chip-rate 10kHz
+  // this must be larger than 4.7kHz
+  pwm_set_frequency(10000);
+  // set waveform 0000_0001_0111_1111
+  pwm_set_data(0x00017fff);
+  // start output
+  pwm_start();
+
+  while(1) {
+    printf("Hello, World!\r\n");
+  }
+  return 0;
+}
+```
 * 録音に用いたソースコードは以下の通り
 ```c
 #include <stdlib.h>
