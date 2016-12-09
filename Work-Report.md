@@ -24,7 +24,9 @@
 
 #### 実演
 ##### 手法
-* 出力波形は0b0000_0001_0111_1111  1bitあたりの間隔は0.1ms、つまり10kHz相当
+* スピーカーからの出力
+  * 出力波形は0b0000_0000_0000_0001_0111_1111_1111_1111
+  * 1bitあたりの間隔は0.1ms、つまり10kHz相当
   * [生の波形データ](data/20161209/waveform.csv)
   * [画像](data/20161209/waveform.png)
     ![出力波形](data/20161209/waveform.png)
@@ -40,7 +42,7 @@ int main(void) {
   // set chip-rate 10kHz
   // this must be larger than 4.7kHz
   pwm_set_frequency(10000);
-  // set waveform 0000_0001_0111_1111
+  // set waveform 0000_0000_0000_0001_0111_1111_1111_1111
   pwm_set_data(0x00017fff);
   // start output
   pwm_start();
