@@ -55,7 +55,7 @@ int main(void) {
 ```
 * 録音は44.1 [kHz]、符号付き8bitで行った
   * 録音に用いたソースコードは以下の通り
-```c
+    ```c
 #include <stdlib.h>
 #include <stdio.h>
 
