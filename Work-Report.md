@@ -31,7 +31,7 @@
   * [画像](data/20161209/waveform.png)
     ![出力波形](data/20161209/waveform.png)
   * ソースコード
-```c
+    ```c
 #include "rpi.h"
 
 #include <stdio.h>
