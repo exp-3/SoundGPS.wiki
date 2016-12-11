@@ -5,7 +5,7 @@ Raspberry Pi B+に対応した。これで死角はない。
 注意点として、これからはkernel.imgだけでなくkernel7.imgもSDカードにコピーしてください。
 
 kernel.img vs kernel7.img
-* ラズパイ1ではkernel.imgが実行される。ラズパイ2ではkernel7.imgが優先的に実行されるが、kenel7.imgが存在しない場合、代わりにkernel.imgが実行される。
+- ラズパイ1ではkernel.imgが実行される。ラズパイ2ではkernel7.imgが優先的に実行されるが、kenel7.imgが存在しない場合、代わりにkernel.imgが実行される。
 
 以下、いじった部分
 * Makefileでラズパイ2B指定用のシンボルRPI2を定義した
