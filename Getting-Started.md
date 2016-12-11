@@ -11,7 +11,7 @@ export PATH=/落としてきたtoolchainのディレクトリまでのパス/bin
 ```
 
 ### ライブラリのシンボリックリンクを張る
-/toolchainのディレクトリ/gcc/arm-none-eabi/5.4.1のシンボリックリンクをSoundGPS/lib/arm/lib/gccに張る。
+/toolchainのディレクトリ/lib/gcc/arm-none-eabi/5.4.1のシンボリックリンクをSoundGPS/lib/arm/lib/gccに張る。
 次に、/toolchainのディレクトリ/arm-none-eabi/libのシンボリックリンクをSoundGPS/lib/arm/lib/newlibに張る。
 また、/toolchainのディレクトリ/arm-none-eabi/includeのシンボリックリンクをSoundGPS/lib/arm/include/newlibに張る。
 ```sh
