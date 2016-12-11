@@ -1,4 +1,16 @@
 # 作業記録
+## 2016/12/12
+### Raspberry Pi B+への対応
+Raspberry Pi B+に対応した。これで死角はない。
+注意点として、これからはkernel.imgだけでなくkernel7.imgもSDカードにコピーしてください。
+kernel.img vs kernel7.img
+* ラズパイ1ではkernel.imgが実行される。ラズパイ2ではkernel7.imgが優先的に実行されるが、kenel7.imgが存在しない場合、代わりにkernel.imgが実行される。
+以下、いじった部分
+* Makefileでラズパイ2B指定用のシンボルRPI2を定義した
+* periphs.hで物理アドレスの先頭番地をボードによって場合分けした
+* startup.Sのスタックポインタの設定部分を場合分けした
+* interrupt.h/.cでRPI1用の例外ベクタ初期化関数を作った
+
 ## 2016/12/11
 とりあえず適当な音をMacから出して，Ubuntuでrecして波形を見てみる
 
