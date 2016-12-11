@@ -22,7 +22,7 @@ $ ln -s /toolchainのディレクトリ/arm-none-eabi/include SoundGPS/lib/arm/i
 
 ### makeが通るか確認
 ```sh
-$ make // SoundGPSディレクトリ内で
+$ make // SoundGPS/rpiディレクトリ内で
 ```
 もしmakeが通らなかったら言ってください。
 
