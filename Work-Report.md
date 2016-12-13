@@ -1,4 +1,30 @@
 # 作業記録
+## 2016/12/13
+波形を録り直した．スピーカーの入力電圧を小さくしたところ，綺麗な波形となった．[2016/12/09の謎の波形]はスピーカーの音割れが原因だったと考えられる．
+
+以下，実験結果を示す．
+### 手法
+* アンプへの入力電圧は振幅が200 [mV]
+* ~~アンプからの出力電圧は~~実験室のPCに入ってるので取ってくる
+
+### 結果
+* 1 [kHz]の矩形波
+  * [生のデータ](data/20161213/log_1kHz.txt)
+  * [画像](data/20161213/log_1kHz.png)
+    ![画像](data/20161213/log_1kHz.png)
+* 3 [kHz]の矩形波
+  * [生のデータ](data/20161213/log_3kHz.txt)
+  * [画像](data/20161213/log_3kHz.png)
+    ![画像](data/20161213/log_3kHz.png)
+* 5 [kHz]の矩形波
+  * [生のデータ](data/20161213/log_5kHz.txt)
+  * [画像](data/20161213/log_5kHz.png)
+    ![画像](data/20161213/log_5kHz.png)
+* 10 [kHz]の矩形波
+  * [生のデータ](data/20161213/log_10kHz.txt)
+  * [画像](data/20161213/log_10kHz.png)
+    ![画像](data/20161213/log_10kHz.png)
+
 ## 2016/12/12
 ### ボード間同期
 ボード間同期の方法としては、あるボードがクロックを出力し、全てのボードがそのクロックのエッジを検出して
@@ -71,71 +97,71 @@ kernel.img vs kernel7.img
     ![出力波形](data/20161209/waveform.png)
   * ソースコード
     ```c
-#include "rpi.h"
+    #include "rpi.h"
 
-#include <stdio.h>
+    #include <stdio.h>
 
-int main(void) {
-  rpi_init();
+    int main(void) {
+      rpi_init();
 
-  // set chip-rate 10kHz
-  // this must be larger than 4.7kHz
-  pwm_set_frequency(10000);
-  // set waveform 0000_0000_0000_0001_0111_1111_1111_1111
-  pwm_set_data(0x00017fff);
-  // start output
-  pwm_start();
+      // set chip-rate 10kHz
+      // this must be larger than 4.7kHz
+      pwm_set_frequency(10000);
+      // set waveform 0000_0000_0000_0001_0111_1111_1111_1111
+      pwm_set_data(0x00017fff);
+      // start output
+      pwm_start();
 
-  while(1) {
-    printf("Hello, World!\r\n");
-  }
-  return 0;
-}
-```
+      while(1) {
+        printf("Hello, World!\r\n");
+      }
+      return 0;
+    }
+    ```
 * 録音は44.1 [kHz]、符号付き8bitで行った
   * 録音に用いたソースコードは以下の通り
     ```c
-#include <stdlib.h>
-#include <stdio.h>
+    #include <stdlib.h>
+    #include <stdio.h>
 
-#define N 120000
+    #define N 120000
 
-int main(int ARGC, char *ARGV[]) {
-  // recプログラムの起動
-  FILE *rec;
-  char cmd[] = "rec -t raw -b 8 -c 1 -e s -r 44100 -";
-  if((rec = popen(cmd, "r")) == NULL) {
-    perror("rec");
-  }
+    int main(int ARGC, char *ARGV[]) {
+      // recプログラムの起動
+      FILE *rec;
+      char cmd[] = "rec -t raw -b 8 -c 1 -e s -r 44100 -";
+      if((rec = popen(cmd, "r")) == NULL) {
+        perror("rec");
+      }
 
-  int n = 0;
-  char buf[N];
+      int n = 0;
+      char buf[N];
 
-  // 3秒間ほど録音
-  while(1) {
-    n += fread(buf + n, sizeof(char), N - n, rec);
-    if(n >= N) {
-      break;
+      // 3秒間ほど録音
+      while(1) {
+        n += fread(buf + n, sizeof(char), N - n, rec);
+        if(n >= N) {
+          break;
+        }
+      }
+
+      // ファイルに書き出し
+      FILE *fp;
+      if ((fp = fopen(ARGV[1], "w")) == NULL) {
+        perror("fopen");
+        exit(1);
+      }
+
+      for(int i = 0; i < N; i++) {
+        fprintf(fp, "%d %d\n", i, buf[i]);
+      }
+
+      fclose(fp);
+      pclose(rec);
+
+      return 0;
     }
-  }
-
-  // ファイルに書き出し
-  FILE *fp;
-  if ((fp = fopen(ARGV[1], "w")) == NULL) {
-    perror("fopen");
-    exit(1);
-  }
-
-  for(int i = 0; i < N; i++) {
-    fprintf(fp, "%d %d\n", i, buf[i]);
-  }
-
-  fclose(fp);
-  pclose(rec);
-
-  return 0;
-}
-```
+    ```
 
 ##### 結果
 * よくわからない波形になった。辛い...
