@@ -11,13 +11,13 @@ export PATH=/落としてきたtoolchainのディレクトリまでのパス/bin
 ```
 
 ### ライブラリのシンボリックリンクを張る
-/toolchainのディレクトリ/lib/gcc/arm-none-eabi/5.4.1のシンボリックリンクをSoundGPS/lib/arm/lib/gccに張る。
-次に、/toolchainのディレクトリ/arm-none-eabi/libのシンボリックリンクをSoundGPS/lib/arm/lib/newlibに張る。
-また、/toolchainのディレクトリ/arm-none-eabi/includeのシンボリックリンクをSoundGPS/lib/arm/include/newlibに張る。
+/toolchainのディレクトリ/lib/gcc/arm-none-eabi/5.4.1のシンボリックリンクをSoundGPS/rpi/lib/arm/lib/gccに張る。
+次に、/toolchainのディレクトリ/arm-none-eabi/libのシンボリックリンクをSoundGPS/rpi/lib/arm/lib/newlibに張る。
+また、/toolchainのディレクトリ/arm-none-eabi/includeのシンボリックリンクをSoundGPS/rpi/lib/arm/include/newlibに張る。
 ```sh
-$ ln -s /toolchainのディレクトリ/lib/gcc/arm-none-eabi/5.4.1 SoundGPS/lib/arm/lib/gcc
-$ ln -s /toolchainのディレクトリ/arm-none-eabi/lib SoundGPS/lib/arm/lib/newlib
-$ ln -s /toolchainのディレクトリ/arm-none-eabi/include SoundGPS/lib/arm/include/newlib
+$ ln -s /toolchainのディレクトリ/lib/gcc/arm-none-eabi/5.4.1 SoundGPS/rpi/lib/arm/lib/gcc
+$ ln -s /toolchainのディレクトリ/arm-none-eabi/lib SoundGPS/rpi/lib/arm/lib/newlib
+$ ln -s /toolchainのディレクトリ/arm-none-eabi/include SoundGPS/rpi/lib/arm/include/newlib
 ```
 
 ### makeが通るか確認
