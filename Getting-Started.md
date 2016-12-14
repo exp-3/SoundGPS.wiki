@@ -11,13 +11,13 @@ export PATH=/落としてきたtoolchainのディレクトリまでのパス/bin
 ```
 
 ### ライブラリのシンボリックリンクを張る
-/toolchainのディレクトリ/lib/gcc/arm-none-eabi/5.4.1のシンボリックリンクをSoundGPS/lib/arm/lib/gccに張る。
-次に、/toolchainのディレクトリ/arm-none-eabi/libのシンボリックリンクをSoundGPS/lib/arm/lib/newlibに張る。
-また、/toolchainのディレクトリ/arm-none-eabi/includeのシンボリックリンクをSoundGPS/lib/arm/include/newlibに張る。
+/toolchainのディレクトリ/lib/gcc/arm-none-eabi/5.4.1のシンボリックリンクをSoundGPS/rpi/lib/arm/lib/gccに張る。
+次に、/toolchainのディレクトリ/arm-none-eabi/libのシンボリックリンクをSoundGPS/rpi/lib/arm/lib/newlibに張る。
+また、/toolchainのディレクトリ/arm-none-eabi/includeのシンボリックリンクをSoundGPS/rpi/lib/arm/include/newlibに張る。
 ```sh
-$ ln -s /toolchainのディレクトリ/lib/gcc/arm-none-eabi/5.4.1 SoundGPS/lib/arm/lib/gcc
-$ ln -s /toolchainのディレクトリ/arm-none-eabi/lib SoundGPS/lib/arm/lib/newlib
-$ ln -s /toolchainのディレクトリ/arm-none-eabi/include SoundGPS/lib/arm/include/newlib
+$ ln -s /toolchainのディレクトリ/lib/gcc/arm-none-eabi/5.4.1 SoundGPS/rpi/lib/arm/lib/gcc
+$ ln -s /toolchainのディレクトリ/arm-none-eabi/lib SoundGPS/rpi/lib/arm/lib/newlib
+$ ln -s /toolchainのディレクトリ/arm-none-eabi/include SoundGPS/rpi/lib/arm/include/newlib
 ```
 
 ### makeが通るか確認
@@ -59,7 +59,14 @@ $ make
 
 尚、ここで横着して、kernel.imgを削除せずに上書きして済まそうとすると、何故かSDカードが認識されなくなるので注意。
 
+###通信をする前に，
+
+Macの場合，serial通信用のケーブルに使われているマイコンのデバイスが無いことがある．
+
+ケーブルの型番をgoogleで検索して，使われているチップを調べて，そのチップのデバイスをググってinstallする．
+
 ### 通信してみる
+
 以下のようにケーブルをピンに接続する。
 ![ピンとケーブルの色対応](images/getting_started/pin_assign.JPG)
 
