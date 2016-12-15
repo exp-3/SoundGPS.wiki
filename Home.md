@@ -1,4 +1,5 @@
 Welcome to the SoundGPS wiki!
+ようこそ! このページは東京大学電気系の3年秋学期に開講される電子情報機器学という授業の製作課題のWikiです。
 
 # はじめ方
 [はじめに](Getting Started)
