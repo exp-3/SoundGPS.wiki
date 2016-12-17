@@ -27,3 +27,4 @@
 
 ## 拡散符号通信
 * [マルチメディア通信に適したDS/CDMA方式における通信速度割り当てに関する研究](https://dspace.jaist.ac.jp/dspace/bitstream/10119/1345/2/906paper.pdf)
+* [スペクトル拡散通信方式](http://dspace.wul.waseda.ac.jp/dspace/bitstream/2065/424/19/Honbun-32_chapter3-2.pdf)
