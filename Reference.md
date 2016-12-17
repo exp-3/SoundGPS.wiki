@@ -24,3 +24,6 @@
 * [RPi 2 boots in HYP mode (bare metal)](https://www.raspberrypi.org/forums/viewtopic.php?f=72&t=130921)
 * [PI2 interrupt handler (ARM timer) never reached](https://www.raspberrypi.org/forums/viewtopic.php?f=72&t=146878)
 * [Screen01 lesson on RPi 2 B](https://www.raspberrypi.org/forums/viewtopic.php?f=72&t=116670)
+
+## 拡散符号通信
+* [マルチメディア通信に適したDS/CDMA方式における通信速度割り当てに関する研究](https://dspace.jaist.ac.jp/dspace/bitstream/10119/1345/2/906paper.pdf)
