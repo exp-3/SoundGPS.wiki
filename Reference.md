@@ -28,3 +28,7 @@
 ## 拡散符号通信
 * [マルチメディア通信に適したDS/CDMA方式における通信速度割り当てに関する研究](https://dspace.jaist.ac.jp/dspace/bitstream/10119/1345/2/906paper.pdf)
 * [スペクトル拡散通信方式](http://dspace.wul.waseda.ac.jp/dspace/bitstream/2065/424/19/Honbun-32_chapter3-2.pdf)
+
+## GPSで用いられるアルゴリズム
+* [理解するためのGPS測位計算プログラム入門](http://www.enri.go.jp/~fks442/K_MUSEN/3rd/3rd070305.pdf)
+* [GPSによる位置検出の基本原理を体験しよう](http://www.enjoy.ne.jp/~k-ichikawa/GPS.html)
