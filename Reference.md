@@ -32,3 +32,4 @@
 ## GPSで用いられるアルゴリズム
 * [理解するためのGPS測位計算プログラム入門](http://www.enri.go.jp/~fks442/K_MUSEN/3rd/3rd070305.pdf)
 * [GPSによる位置検出の基本原理を体験しよう](http://www.enjoy.ne.jp/~k-ichikawa/GPS.html)
+* [衛星測位工学](http://www.denshi.e.kaiyodai.ac.jp/kubo/class_gnss.pdf)
