@@ -1,5 +1,4 @@
 # 参考
-以下のページを参考に~~(もといコピペ)~~しました。大変勉強になりました。ありがとうございました。
 ## ARM・Raspberry Piのリファレンスマニュアル
 * [BCM2835 ARM Peripherals](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2835/BCM2835-ARM-Peripherals.pdf)
 * [BCM2836 ARM-local peripherals](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2836/QA7_rev3.4.pdf)
