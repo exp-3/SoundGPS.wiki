@@ -1,14 +1,11 @@
 # はじめに
 ## 環境構築
 ### ARM用のToolchainをいれる
-[GNU ARM Embedded Toolchain](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads)を適当な場所にダウンロード。これは、コンパイラやリンカなど、arm用のソフトウェア開発で必要となるツールをセットにしたものなので、これを展開。
+[GNU ARM Embedded Toolchain](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads)
+コンパイラやリンカなどのarm開発に必要なツールセットを↑から取ってくる
 
 ### コンパイラへのパスを通す
-展開したら、そのディレクトリの中のbinディレクトリにパスを通す。Macではどうするべきなのか分からないが、linuxでは.zshrcなどに以下のように記述する。
-```sh
-### in .zshrc
-export PATH=/落としてきたtoolchainのディレクトリまでのパス/bin:$PATH
-```
+展開したら、そのディレクトリの中のbinディレクトリにパスを通す。
 
 ### ライブラリのシンボリックリンクを張る
 /toolchainのディレクトリ/lib/gcc/arm-none-eabi/5.4.1のシンボリックリンクをSoundGPS/rpi/lib/arm/lib/gccに張る。
@@ -24,7 +21,6 @@ $ ln -s /toolchainのディレクトリ/arm-none-eabi/include SoundGPS/rpi/lib/a
 ```sh
 $ make // SoundGPS/rpiディレクトリ内で
 ```
-もしmakeが通らなかったら言ってください。
 
 ----
 ## Hello, World!
