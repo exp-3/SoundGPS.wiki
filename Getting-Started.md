@@ -70,12 +70,7 @@ Macの場合，serial通信用のケーブルに使われているマイコン�
 以下のようにケーブルをピンに接続する。
 ![ピンとケーブルの色対応](images/getting_started/pin_assign.JPG)
 
-screenコマンドによりシリアル通信ができる。
-以下のサイトが参考になるかも
-* [Mac の screen コマンドでシリアル通信](http://qiita.com/hideyuki/items/9258f33180d98ad0cb1e)
-* [screenコマンド一覧](http://www.limy.org/program/screen.html)
-
-(他にもminicom, TeraTerm, SmartCOMなど、シリアル通信のためのソフトウェアは色々あるので、試してみると良いかも。僕はscreenを使うとterminalがバグるのでminicomを使ってます。また、とある友人はSmartCOMをめっちゃ推してました。)
+シリアル通信を行う。以下ではscreenコマンドを用いてこれを行う。
 
 以下のコマンドを実行
 ```sh
